@@ -1,7 +1,7 @@
 # NAME: Tracking
 # AUTHOR: YYDS666
 # UPDATED: 2026-12-24 06:24:09
-# TOTAL: 352
+# TOTAL: 349
 +.004430.xyz
 +.0123456789nonexistent.com
 +.213891.xyz
@@ -282,7 +282,6 @@ tracker.gcvchp.com
 tracker.gigatorrents.ws
 tracker.gmi.gd
 tracker.halfchub.club
-tracker.hdarea.club
 tracker.hismz.cn
 tracker.ilibr.org
 tracker.internetwarriors.net
@@ -291,7 +290,6 @@ tracker.ipv6tracker.org
 tracker.iro.moe
 tracker.ixuexi.click
 tracker.kali.org
-tracker.keepfrds.com
 tracker.kitaujisub.site
 tracker.linkomanija.org
 tracker.lintk.me
@@ -309,7 +307,6 @@ tracker.openwebtorrent.com
 tracker.openzim.org
 tracker.orsvarn.com
 tracker.picotorrent.one
-tracker.piggo.me
 tracker.playground.ru
 tracker.pmman.tech
 tracker.privateseedbox.xyz
